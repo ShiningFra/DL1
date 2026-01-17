@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Workspace/DL/DL1/mlruns/0/8c1659359bc84fa0a8f4247945efc1d7/artifacts
+end_time: 1768644636352
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 8c1659359bc84fa0a8f4247945efc1d7
+run_name: gregarious-rat-575
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768644559615
+status: 3
+tags: []
+user_id: Roddier

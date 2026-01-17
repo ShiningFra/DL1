@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Workspace/DL/DL1/mlruns/0/models/m-478a5738ef0c4856b69ce01e3c8ff2ac/artifacts
+creation_timestamp: 1768644600277
+experiment_id: '0'
+last_updated_timestamp: 1768644636208
+model_id: m-478a5738ef0c4856b69ce01e3c8ff2ac
+model_type: null
+name: mnist-model
+source_run_id: 8c1659359bc84fa0a8f4247945efc1d7
+status: 2
+status_message: null
