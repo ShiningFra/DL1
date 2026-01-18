@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Workspace/DL/DL1/mlruns/0/ceb04e233963420f98d765a8b2d61add/artifacts
+end_time: 1768720094407
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ceb04e233963420f98d765a8b2d61add
+run_name: Optimizer_Comparison_Adam
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768720050498
+status: 3
+tags: []
+user_id: Roddier

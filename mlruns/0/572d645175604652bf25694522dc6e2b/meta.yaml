@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Workspace/DL/DL1/mlruns/0/572d645175604652bf25694522dc6e2b/artifacts
+end_time: 1768720050478
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 572d645175604652bf25694522dc6e2b
+run_name: Optimizer_Comparison_RMSprop
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768719994230
+status: 3
+tags: []
+user_id: Roddier

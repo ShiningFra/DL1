@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Workspace/DL/DL1/mlruns/0/models/m-a19d40193fbe43a2913a8e46d5485ff9/artifacts
+creation_timestamp: 1768720029491
+experiment_id: '0'
+last_updated_timestamp: 1768720050457
+model_id: m-a19d40193fbe43a2913a8e46d5485ff9
+model_type: null
+name: model_RMSprop
+source_run_id: 572d645175604652bf25694522dc6e2b
+status: 2
+status_message: null

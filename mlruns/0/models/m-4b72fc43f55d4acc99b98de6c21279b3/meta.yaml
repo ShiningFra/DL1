@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Workspace/DL/DL1/mlruns/0/models/m-4b72fc43f55d4acc99b98de6c21279b3/artifacts
+creation_timestamp: 1768719916936
+experiment_id: '0'
+last_updated_timestamp: 1768719994147
+model_id: m-4b72fc43f55d4acc99b98de6c21279b3
+model_type: null
+name: model_SGD_with_momentum
+source_run_id: 08f2cb4a91e445d99d974ff90684e026
+status: 2
+status_message: null

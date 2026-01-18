@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Workspace/DL/DL1/mlruns/0/08f2cb4a91e445d99d974ff90684e026/artifacts
+end_time: 1768719994200
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 08f2cb4a91e445d99d974ff90684e026
+run_name: Optimizer_Comparison_SGD_with_momentum
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1768719876102
+status: 3
+tags: []
+user_id: Roddier
